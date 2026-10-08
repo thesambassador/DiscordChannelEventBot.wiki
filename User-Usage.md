@@ -1,7 +1,7 @@
 # Quickstart/Summary:
 * To create an event, go to the #events channel, scroll to the bottom, and click "Create Event", then fill in the prompts. Note that the time is the START time, not a range, and you should specify AM or PM for best results.
 
-![createventButton](https://github.com/thesambassador/DiscordChannelEventBot/blob/master/wikiscreenshots/newCreateEventButton.gif)
+![createventButton](https://github.com/thesambassador/DiscordChannelEventBot/blob/master/wikiscreenshots/newCreateEvent.mp4)
 
 * Alternatively, in any channel, type in /event and fill in the prompts. 
 ![createventCommand](https://github.com/thesambassador/DiscordChannelEventBot/blob/master/wikiscreenshots/newCreateEventCommand.gif)
@@ -10,11 +10,11 @@
 
 * To edit the event, go to the #events channel, click your event in the bottom summary to move up to it, then click the drop down and choose "Edit Event"
 
-![editevent](https://github.com/thesambassador/DiscordChannelEventBot/blob/master/wikiscreenshots/newEditEvent.gif)
+![editevent](https://github.com/thesambassador/DiscordChannelEventBot/blob/master/wikiscreenshots/newEditEvent.mp4)
 
 * To delete the event, go to the #events channel, click your event in the bottom summary to move up to it, then click the drop down and choose "Delete Event". Type in "DELETE" in the prompt to confirm that you actually want to delete it.
 
-![deleteevent](https://github.com/thesambassador/DiscordChannelEventBot/blob/master/wikiscreenshots/newDeleteEvent.gif)
+![deleteevent](https://github.com/thesambassador/DiscordChannelEventBot/blob/master/wikiscreenshots/newDeleteEvent.mp4)
 
 * Events are summarized at the bottom of the events channel. Click the event title to go to the event, click the drop down to RSVP:
 
